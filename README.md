@@ -1,22 +1,29 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14213d,100:2f4bff&height=180&section=header&text=Ashish%20Kumar&fontSize=48&fontColor=ffffff" alt="Ashish Kumar" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f1730,100:2f4bff&height=200&section=header&text=Ashish%20Kumar&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Kolkata&descSize=18&descAlignY=60" alt="Ashish Kumar banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=2F4BFF&center=true&vCenter=true&width=520&lines=CS+student+at+Techno+India+University;Python+%7C+React+%7C+ML+basics;AI+Web+Development+Intern" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=9AABFF&center=true&vCenter=true&width=560&lines=Building+web+apps+with+Python+%26+React;AI+Web+Development+Intern;Learning+DSA+%26+machine+learning;Open+to+internships+and+student+projects" alt="Typing intro" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-14213d?style=for-the-badge&logo=googlechrome&logoColor=white)](https://claude.ai/artifact/GvbKxav1UAFPJpVmNQjVtQ)
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0f1730?style=for-the-badge&logo=googlechrome&logoColor=white)](https://claude.ai/artifact/GvbKxav1UAFPJpVmNQjVtQ)
 [![Email](https://img.shields.io/badge/Email-2f4bff?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bd8566987@gmail.com)
+[![GitHub followers](https://img.shields.io/github/followers/knightking18-kss?label=Followers&style=for-the-badge&logo=github&color=0f1730)](https://github.com/knightking18-kss)
 
 </div>
 
-## About me
+---
 
-- B.Tech Computer Science student at Techno India University (2024 to 2028), Kolkata
-- AI Web Development Intern at Inamigous
-- Student Representative and member of the Coding Club
-- Learning data structures and algorithms, and building web apps with React
+### About me
 
-## Tech stack
+I'm a B.Tech Computer Science student at **Techno India University, Kolkata** (2024 to 2028). I build web apps, mostly with Python and React, and I'm getting deeper into data structures, algorithms and machine learning.
+
+- AI Web Development Intern at **Inamigous**
+- Student Representative and member of the **Coding Club**
+- Currently learning: DSA, machine learning with NumPy and Pandas
+- Open to internships and student projects
+
+### Tech stack
 
 <div align="center">
 
@@ -24,34 +31,31 @@
 
 </div>
 
-## Featured projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| [GroceryMart](https://github.com/knightking18-kss/GROCERY-MANAGMENT-SYSTEM-) | Offline grocery app: customers, inventory, invoices, CSV export | React, Vite, JavaScript |
-| [MSM Entertainment site](https://github.com/knightking18-kss/Agency-Marketing-website) | Agency website with a motion-led redesign | HTML, CSS, JavaScript |
-| [Receipt OCR to dataframe](https://github.com/knightking18-kss/FIRST-ONE) | Reads receipts with OCR (Ollama) into a pandas dataframe | Python, Jupyter |
-
-## GitHub stats
+### Featured projects
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=knightking18-kss&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=knightking18-kss&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<a href="https://github.com/knightking18-kss/GROCERY-MANAGMENT-SYSTEM-"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=knightking18-kss&repo=GROCERY-MANAGMENT-SYSTEM-&bg_color=0f1730&title_color=9aabff&text_color=eef0f6&icon_color=2f4bff&border_color=2a3558" alt="GroceryMart" /></a>
+<a href="https://github.com/knightking18-kss/Agency-Marketing-website"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=knightking18-kss&repo=Agency-Marketing-website&bg_color=0f1730&title_color=9aabff&text_color=eef0f6&icon_color=2f4bff&border_color=2a3558" alt="MSM Entertainment website" /></a>
+<a href="https://github.com/knightking18-kss/FIRST-ONE"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=knightking18-kss&repo=FIRST-ONE&bg_color=0f1730&title_color=9aabff&text_color=eef0f6&icon_color=2f4bff&border_color=2a3558" alt="Receipt OCR to dataframe" /></a>
 
 </div>
 
-<!--
-**knightking18-kss/knightking18-kss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- **GroceryMart**: offline grocery app with customers, inventory, invoices and CSV export (React, Vite)
+- **MSM Entertainment website**: agency marketing site with a motion-led redesign
+- **Receipt OCR to dataframe**: Jupyter notebook that turns receipts into a pandas dataframe using Ollama
 
-Here are some ideas to get you started:
+### GitHub stats
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=knightking18-kss&show_icons=true&bg_color=0f1730&title_color=9aabff&text_color=eef0f6&icon_color=2f4bff&border_color=2a3558" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=knightking18-kss&layout=compact&bg_color=0f1730&title_color=9aabff&text_color=eef0f6&border_color=2a3558" alt="Top languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=knightking18-kss&background=0f1730&ring=2f4bff&fire=2f4bff&currStreakLabel=9aabff&sideLabels=9aabff&currStreakNum=eef0f6&sideNums=eef0f6&dates=a1abc4&stroke=2a3558&border=2a3558" alt="Streak" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2f4bff,100:0f1730&height=100&section=footer" width="100%" alt="" />

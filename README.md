@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f1730,100:2f4bff&height=200&section=header&text=Ashish%20Kumar&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Kolkata&descSize=18&descAlignY=60" alt="Ashish Kumar banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=9AABFF&center=true&vCenter=true&width=560&lines=Building+web+apps+with+Python+%26+React;AI+Web+Development+Intern;Learning+DSA+%26+machine+learning;Open+to+internships+and+student+projects" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=9AABFF&center=true&vCenter=true&width=560&lines=ML+Basics+knowledge+%26+React;AI+Web+Development+Intern;Learning+DSA+%26+machine+learning;Open+to+internships+and+student+projects" alt="Typing intro" />
 
 <br/>
 

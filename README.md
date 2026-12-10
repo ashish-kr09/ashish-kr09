@@ -16,11 +16,11 @@
 
 ### About me
 
-I'm a B.Tech Computer Science student at **Techno India University, Kolkata** (2024 to 2028). I build web apps, mostly with Python and React, and I'm getting deeper into data structures, algorithms and machine learning.
+I'm a B.Tech Computer Science student at **Techno India University, Kolkata** (2024 to 2028), a full stack developer with a strong passion for building modern, user-focused web experiences. I'm highly skilled in frontend development, crafting clean, responsive and visually polished interfaces, and I'm comfortable working across the entire stack, from designing intuitive UIs to building reliable backends. I have a solid command of Python and the core programming languages, along with hands-on knowledge of machine learning, which lets me bring intelligent, data-driven features into the products I build. I enjoy turning ideas into real, working applications, and I'm always learning new technologies to write better code and deliver better results.
 
 - AI Web Development Intern at **Inamigous**
-- Student Representative and member of the **Coding Club**
-- Currently learning: DSA, machine learning with NumPy and Pandas
+- Pursuing internship at "I B M"
+- Currently learning: Advance Machine learning, Backend
 - Open to internships and student projects
 
 ### Tech stack

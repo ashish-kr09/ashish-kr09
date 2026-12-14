@@ -12,7 +12,7 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=knightking18-kss&label=Profile+Views&style=for-the-badge&color=0f1730)
 
 
-[![LinkedIn]https://www.linkedin.com/in/ashish-kumar-a720b7323?utm_source=share_via&utm_content=profile&utm_medium=member_android
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashish-kumar-a720b7323/)
 -->
 
 </div>

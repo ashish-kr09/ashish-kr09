@@ -11,8 +11,8 @@
 [![GitHub followers](https://img.shields.io/github/followers/knightking18-kss?label=Followers&style=for-the-badge&logo=github&color=2f4bff)](https://github.com/ashish-kr09)
 ![Profile Views](https://komarev.com/ghpvc/?username=knightking18-kss&label=Profile+Views&style=for-the-badge&color=0f1730)
 
-<!-- Add your LinkedIn here:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-USERNAME)
+
+[![LinkedIn]https://www.linkedin.com/in/ashish-kumar-a720b7323?utm_source=share_via&utm_content=profile&utm_medium=member_android
 -->
 
 </div>

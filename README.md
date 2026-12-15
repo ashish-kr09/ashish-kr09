@@ -43,7 +43,13 @@ I work comfortably across the whole stack, from designing intuitive UIs to build
 
 <p align="center">
   <a href="https://coursera.org/verify/II0A8ZX0CU8K"><img src="supervised-machine-learning-deeplearning-ai.png" width="32%" alt="Supervised Machine Learning - DeepLearning.AI & Stanford"></a>
+
+
+  
   <a href="https://coursera.org/verify/BHAMFYDN2SDA"><img src="programming-in-python-meta.png" width="32%" alt="Programming in Python - Meta"></a>
+
+
+  
   <a href="https://coursera.org/verify/IU422W1MLEV3"><img src="html-how-to-build-a-website-university-of-london.png" width="32%" alt="HTML: How to Build a Website - University of London"></a>
 </p>
 

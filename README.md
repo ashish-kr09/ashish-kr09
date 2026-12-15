@@ -42,7 +42,7 @@ I work comfortably across the whole stack, from designing intuitive UIs to build
 ## 🎓 Certifications
 
 <p align="center">
-  <a href="https://coursera.org/verify/II0A8ZX0CU8K"><img src="supervised-machine-learning-deeplearning-ai.png" width="32%" alt="Supervised Machine Learning - DeepLearning.AI & Stanford"></a>
+              <a href="https://coursera.org/verify/II0A8ZX0CU8K"><img src="supervised-machine-learning-deeplearning-ai.png" width="32%" alt="Supervised Machine Learning - DeepLearning.AI & Stanford"></a>
 
 
   

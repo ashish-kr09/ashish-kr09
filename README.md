@@ -9,16 +9,20 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live-2f4bff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://claude.ai/artifact/GvbKxav1UAFPJpVmNQjVtQ)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-0f1730?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bd8566987@gmail.com)
 [![GitHub followers](https://img.shields.io/github/followers/knightking18-kss?label=Followers&style=for-the-badge&logo=github&color=2f4bff)](https://github.com/ashish-kr09)
-![Profile Views](https://komarev.com/ghpvc/?username=knightking18-kss&label=Profile+Views&style=for-the-badge&color=0f1730)
+![Profile Views](https://komarev.com/ghpvc/?username=knightking18-kss&label=Profile+Views&style=for-the-badge&color=0f1730)<img width="1650" height="1275" alt="html-how-to-build-a-website-university-of-london" src="https://github.com/user-attachments/assets/2c94d1e5-d225-41dc-aeb7-f47dc9b671b8" />
+
 ## 🎓 Certifications
 
-| Certificate | Issued by | Date | Verify |
-|---|---|---|---|
-| Supervised Machine Learning: Regression and Classification | DeepLearning.AI & Stanford Online (Coursera) | Nov 27, 2026 | [Verify](https://coursera.org/verify/II0A8ZX0CU8K) |
-| Programming in Python | Meta (Coursera) | Nov 23, 2026 | [Verify](https://coursera.org/verify/BHAMFYDN2SDA) |
-| HTML: How to Build a Website | University of London (Coursera) | Dec 15, 2026 | [Verify](https://coursera.org/verify/IU422W1MLEV3) |
+## 🎓 Certifications
 
-📁 [View all certificate files](https://github.com/ashish-kr09/certificates)
+<p align="center">
+  <a href="https://coursera.org/verify/II0A8ZX0CU8K"><img src="supervised-machine-learning-deeplearning-ai.png" width="32%" alt="Supervised Machine Learning - DeepLearning.AI & Stanford"></a>
+  <a href="https://coursera.org/verify/BHAMFYDN2SDA"><img src="programming-in-python-meta.png" width="32%" alt="Programming in Python - Meta"></a>
+  <a href="https://coursera.org/verify/IU422W1MLEV3"><img src="html-how-to-build-a-website-university-of-london.png" width="32%" alt="HTML: How to Build a Website - University of London"></a>
+</p><img width="1650" height="1275" alt="html-how-to-build-a-website-university-of-london" src="https://github.com/user-attachments/assets/727a494e-9210-496c-b088-c249cad90ed8" />
+<img width="1650" height="1275" alt="programming-in-python-meta" src="https://github.com/user-attachments/assets/96f2edc2-8426-4fa9-bd00-54521faded5e" />
+<img width="1650" height="1275" alt="supervised-machine-learning-deeplearning-ai" src="https://github.com/user-attachments/assets/f8747d2f-5884-4aac-9bc1-40b46c7a6b96" />
+
 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashish-kumar-a720b7323/)

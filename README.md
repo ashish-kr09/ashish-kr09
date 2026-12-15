@@ -9,7 +9,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live-2f4bff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://claude.ai/artifact/GvbKxav1UAFPJpVmNQjVtQ)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-0f1730?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bd8566987@gmail.com)
 [![GitHub followers](https://img.shields.io/github/followers/knightking18-kss?label=Followers&style=for-the-badge&logo=github&color=2f4bff)](https://github.com/ashish-kr09)
-![Profile Views](https://komarev.com/ghpvc/?username=knightking18-kss&label=Profile+Views&style=for-the-badge&color=0f1730)<img width="1650" height="1275" alt="html-how-to-build-a-website-university-of-london" src="https://github.com/user-attachments/assets/2c94d1e5-d225-41dc-aeb7-f47dc9b671b8" />
+
 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashish-kumar-a720b7323/)

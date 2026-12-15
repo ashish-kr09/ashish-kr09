@@ -10,6 +10,15 @@
 [![Email](https://img.shields.io/badge/Email-Contact_Me-0f1730?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bd8566987@gmail.com)
 [![GitHub followers](https://img.shields.io/github/followers/knightking18-kss?label=Followers&style=for-the-badge&logo=github&color=2f4bff)](https://github.com/ashish-kr09)
 ![Profile Views](https://komarev.com/ghpvc/?username=knightking18-kss&label=Profile+Views&style=for-the-badge&color=0f1730)
+## 🎓 Certifications
+
+| Certificate | Issued by | Date | Verify |
+|---|---|---|---|
+| Supervised Machine Learning: Regression and Classification | DeepLearning.AI & Stanford Online (Coursera) | Nov 27, 2026 | [Verify](https://coursera.org/verify/II0A8ZX0CU8K) |
+| Programming in Python | Meta (Coursera) | Nov 23, 2026 | [Verify](https://coursera.org/verify/BHAMFYDN2SDA) |
+| HTML: How to Build a Website | University of London (Coursera) | Dec 15, 2026 | [Verify](https://coursera.org/verify/IU422W1MLEV3) |
+
+📁 [View all certificate files](https://github.com/ashish-kr09/certificates)
 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashish-kumar-a720b7323/)

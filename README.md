@@ -123,14 +123,14 @@ I work comfortably across the whole stack, from designing intuitive UIs to build
 
 <br/>
 
-## 📊 GitHub Stats
+## 📊 GitHub Stats 
 
 <div align="center">
 
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=knightking18-kss&show_icons=true&bg_color=0f1730&title_color=9aabff&text_color=eef0f6&icon_color=2f4bff&border_color=2a3558&rank_icon=github" alt="GitHub stats" />
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=knightking18-kss&layout=compact&bg_color=0f1730&title_color=9aabff&text_color=eef0f6&border_color=2a3558" alt="Top languages" />
 
-<br/>
+<br/> 
 
 <img src="https://streak-stats.demolab.com/?user=knightking18-kss&background=0f1730&ring=2f4bff&fire=2f4bff&currStreakLabel=9aabff&sideLabels=9aabff&currStreakNum=eef0f6&sideNums=eef0f6&dates=a1abc4&stroke=2a3558&border=2a3558" alt="Streak" />
 

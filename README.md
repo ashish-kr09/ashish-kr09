@@ -9,7 +9,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live-2f4bff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://claude.ai/artifact/GvbKxav1UAFPJpVmNQjVtQ)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-0f1730?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bd8566987@gmail.com)
 [![GitHub followers](https://img.shields.io/github/followers/knightking18-kss?label=Followers&style=for-the-badge&logo=github&color=2f4bff)](https://github.com/ashish-kr09)
-
+  
 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashish-kumar-a720b7323/)

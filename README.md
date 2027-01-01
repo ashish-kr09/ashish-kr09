@@ -71,6 +71,7 @@ I work comfortably across the whole stack, from designing intuitive UIs to build
 ![Pandas](https://img.shields.io/badge/Pandas-161b22?style=for-the-badge&logo=pandas&logoColor=a371f7)
 ![Jupyter](https://img.shields.io/badge/Jupyter-161b22?style=for-the-badge&logo=jupyter&logoColor=a371f7)
 ![Ollama](https://img.shields.io/badge/Ollama-161b22?style=for-the-badge&logo=ollama&logoColor=a371f7)
+![sicikitlearn]
 
 **Tools**
 
